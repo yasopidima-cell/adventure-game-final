@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ماموریت نجات جنگل رنگین‌کمان | بازی کسرها</title>
+<meta name="claude:search" content="بازی ماجراجویی و پرش برای تمرین فصل دوم ریاضی پنجم؛ شامل تبدیل عدد مخلوط به کسر، مخرج مشترک، جمع و تفریق، ضرب و تقسیم کسرها. یک دختر ماجراجو از جنگل و رودخانه می‌گذرد تا فانوس جنگل را روشن کند.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff1f7;--card:#fff;--ink:#3b2147;--muted:#7a6585;--pink:#e84d97;--btn:#c42a76;--pink2:#ffd6e8;--mint:#1f9d7a;--mintBg:#d8f6ec;--bad:#c4304f;--badBg:#ffe2e8;--line:#e9cfe0;--l1:#ff9ec9;--l2:#b9a4ff;--l3:#8fe3c8;--l4:#ffcf9e;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#241529;--card:#33203b;--ink:#fbeef6;--muted:#c7a9d1;--pink:#ff7ab8;--pink2:#5a2a47;--mint:#6fe0bd;--mintBg:#1f4a3f;--bad:#ff8fa5;--badBg:#5a2433;--line:#5a3d66;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#241529;--card:#33203b;--ink:#fbeef6;--muted:#c7a9d1;--pink:#ff7ab8;--pink2:#5a2a47;--mint:#6fe0bd;--mintBg:#1f4a3f;--bad:#ff8fa5;--badBg:#5a2433;--line:#5a3d66;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Segoe UI","Noto Sans Arabic","Noto Naskh Arabic",Arial,sans-serif;line-height:1.7;font-size:17px}
+.wrap{max-width:560px;margin:0 auto;padding:14px 14px 40px}
+.card{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:18px;margin-top:12px}
+h1{font-size:30px;margin:6px 0;font-weight:800;line-height:1.4}
+.muted{color:var(--muted);font-size:15px;margin:6px 0}
+.hero{text-align:center;padding-top:22px}
+.big{font-size:64px;line-height:1.2}
+input{width:100%;font:inherit;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);margin:10px 0;text-align:center}
+input:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.go{font:inherit;font-weight:800;font-size:18px;background:var(--btn);color:#fff;border:0;border-radius:16px;padding:12px 26px;cursor:pointer;width:100%;margin-top:10px}
+.top{display:flex;gap:12px;align-items:flex-end;justify-content:space-between}
+.stat{font-weight:600}
+.dots{display:flex;gap:5px;margin-top:6px}
+.dots i{flex:1;height:10px;border-radius:6px;background:var(--line)}
+.dots i.ok{background:var(--pink)}.dots i.no{background:var(--bad)}.dots i.cur{outline:2px solid var(--ink);outline-offset:1px}
+.cakebox{display:flex;justify-content:center;min-height:190px;align-items:flex-end}
+.cake{display:flex;flex-direction:column-reverse;align-items:center}
+.plate{width:190px;height:10px;background:var(--line);border-radius:10px}
+.ly{height:15px;border-radius:7px;margin-bottom:1px;animation:pop .4s ease-out}
+.top-e{font-size:28px;line-height:1}
+@keyframes pop{from{transform:scaleX(.2);opacity:0}to{transform:none;opacity:1}}
+.tag{display:inline-block;background:var(--pink2);border-radius:20px;padding:2px 14px;font-weight:600;font-size:14px}
+.ex{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px;font-size:30px;font-weight:800;margin:14px 0}
+.mx{display:inline-flex;align-items:center;gap:4px;direction:ltr}
+.fr{display:inline-flex;flex-direction:column;align-items:center;font-size:.8em;line-height:1.15}
+.fr i{font-style:normal;padding:0 5px}.fr i:first-child{border-bottom:3px solid currentColor}
+.box{display:inline-block;min-width:44px;text-align:center;border:3px dashed var(--pink);border-radius:12px;padding:0 8px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.opt{font:inherit;background:var(--card);color:var(--ink);border:3px solid var(--line);border-radius:18px;padding:10px 6px;font-size:26px;font-weight:800;cursor:pointer;min-height:76px;display:flex;align-items:center;justify-content:center}
+.opt:hover:not(:disabled){border-color:var(--pink)}
+.opt.good{background:var(--mintBg);border-color:var(--mint)}.opt.bad{background:var(--badBg);border-color:var(--bad)}
+.vis{direction:ltr;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px;margin:12px 0}
+.vis .op{font-size:30px;font-weight:800}
+.row{display:flex;flex-direction:column;gap:6px}
+.unit{display:flex;direction:ltr;border:3px solid var(--ink);border-radius:10px;overflow:hidden;width:108px;height:32px}
+.unit i{flex:1;border-left:2px solid var(--ink)}.unit i:first-child{border-left:0}
+.unit i.f{background:var(--pink)}
+.units{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:ltr;margin:12px 0}
+.unit.big{width:min(150px,42vw);height:52px}
+.unit.big .c{flex:1;border:0;border-left:2px solid var(--ink);background:transparent;cursor:pointer;padding:0}
+.unit.big .c:first-child{border-left:0}.unit.big .c.on{background:var(--pink)}
+.fb{margin-top:14px;border-radius:18px;padding:12px 14px}
+.fb.ok{background:var(--mintBg)}.fb.no{background:var(--badBg)}
+.fb p{margin:4px 0}.fb .mx{font-size:22px;vertical-align:middle}.fb .fr{font-size:.95em}
+.res{text-align:center}
+.rainbow-dormant{filter:grayscale(1);opacity:.28;transition:filter 1s ease,opacity 1s ease}
+.rainbow-dormant.lit{filter:grayscale(0);opacity:1}
+.final-rainbow{font-size:100px;line-height:1.2;filter:grayscale(1);opacity:.25;transition:filter 1s ease,opacity 1s ease;display:inline-block}
+.final-rainbow.lit{filter:grayscale(0);opacity:1;animation:rainbowGlow 1.2s ease-in-out 2}
+.final-girl{font-size:62px;display:inline-block;opacity:0;transform:translate(-110px,35px) scale(.8);margin-top:-10px}
+.final-girl.jump-on{opacity:1;animation:girlLand 1.25s cubic-bezier(.2,.8,.25,1) forwards}
+@keyframes girlLand{0%{transform:translate(-110px,35px) scale(.8)}55%{transform:translate(-30px,-75px) scale(1.05) rotate(-8deg)}100%{transform:translate(0,-5px) scale(1) rotate(0)}}
+@keyframes rainbowGlow{0%,100%{filter:grayscale(0);opacity:1}50%{filter:grayscale(0) drop-shadow(0 0 18px #ffcf5a);opacity:1}}
+.stars{font-size:30px}
+.lvl{font-size:22px;font-weight:800;color:var(--pink)}
+
+.scene{position:relative;height:390px;border-radius:22px;overflow:hidden;border:3px solid #fff;margin-top:12px;direction:ltr;background:linear-gradient(#62d9f4 0%,#b8f5f2 48%,#ffdbec 100%);box-shadow:inset 0 0 30px #fff8}
+.scene.clouds{background:linear-gradient(#5c5ed5 0%,#a58af4 42%,#f7b8e8 100%)}
+.scene:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 18% 18%,#fff9 0 2%,transparent 18%),radial-gradient(ellipse at 78% 24%,#fff8 0 3%,transparent 20%);pointer-events:none}
+.track{position:absolute;left:0;top:0;height:100%;transition:transform .8s ease-in-out}
+.water{position:absolute;left:0;bottom:0;height:82px;background:radial-gradient(ellipse at 25% 25%,#b8fff6 0 2px,transparent 4px),radial-gradient(ellipse at 75% 65%,#e0ffff 0 2px,transparent 4px),linear-gradient(180deg,#42d9d1,#168fc9 68%,#0875ad);background-size:95px 35px,130px 40px,auto;border-top:8px solid #a4fff0}
+.bank{position:absolute;bottom:66px;height:35px;border-radius:50% 50% 0 0;background:linear-gradient(#8ce66f,#31b86b);box-shadow:0 -8px 0 #c6ff8c}
+.grass{position:absolute;bottom:92px;font-size:27px;filter:drop-shadow(0 2px 1px #287b4b)}
+.pl{position:absolute;width:82px;height:25px;border-radius:55% 45% 50% 50%;background:radial-gradient(ellipse at 35% 25%,#c9ff9a,#50c978 60%,#209b72);border:3px solid #d5ffb3;box-shadow:0 7px 0 #168d8a,0 10px 12px #075d6d66}
+.pl:after{content:"";position:absolute;right:18px;top:3px;width:2px;height:17px;background:#eaffbd;transform:rotate(35deg)}
+.pl.w1{background:radial-gradient(ellipse at 35% 25%,#d8ff9d,#5ad77c 60%,#239c70)}
+.pl.cloud{width:100px;height:42px;border:0;border-radius:35px;background:radial-gradient(circle at 25% 65%,#fff 0 18px,transparent 19px),radial-gradient(circle at 48% 38%,#fff 0 25px,transparent 26px),radial-gradient(circle at 72% 63%,#fff 0 20px,transparent 21px);filter:drop-shadow(0 8px 0 #8571dc) drop-shadow(0 12px 12px #483ba866)}
+.girl{position:absolute;z-index:4;width:78px;height:92px;bottom:0;display:flex;align-items:center;justify-content:center;font-size:66px;line-height:1;transform-origin:50% 85%;filter:drop-shadow(0 5px 3px #4c438855);user-select:none}
+.dec{position:absolute;font-size:30px;filter:drop-shadow(0 3px 2px #5b438855)}
+.sky{position:absolute;top:10px;left:0;font-size:34px;animation:dr 40s linear infinite;opacity:.9}
+@keyframes dr{from{transform:translateX(-60px)}to{transform:translateX(640px)}}
+.bn{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%) scale(.6);background:var(--card);color:var(--ink);border-radius:20px;padding:8px 16px;font-weight:800;font-size:17px;opacity:0;transition:.4s;white-space:nowrap;direction:rtl;z-index:5;pointer-events:none}
+.bn.show{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.fly{position:absolute;font-size:26px;z-index:6;pointer-events:none}
+.snd{font:inherit;font-size:20px;background:none;border:0;cursor:pointer;color:var(--ink)}
+.res{position:relative;overflow:hidden}.cf{position:absolute;top:-30px;font-size:26px;pointer-events:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section id="s0" class="card hero">
+  <div class="big">🧭🌳</div>
+  <h1>ماموریت نجات جنگل رنگین‌کمان</h1>
+  <p class="muted">برای بیدار کردن رنگین‌کمان جادویی، اول باید از برکه‌ی نیلوفری و سنگ‌های رنگی آن عبور کنی؛ بعد با حل سؤال‌ها از روی ابرهای پنبه‌ای بالا بروی و ستاره‌ی رنگین‌کمان را روشن کنی!</p>
+  <input id="nm" maxlength="30" placeholder="اسمت را بنویس" aria-label="اسم">
+  <button class="go" id="st">شروع ماجراجویی ✨</button>
+</section>
+<section id="s1" hidden>
+  <div class="card" style="margin-top:0"><div class="top"><div class="stat" id="who"></div><div class="stat"><span id="gm"></span> <button class="snd" id="sn" aria-label="صدا">🔊</button></div></div><div class="dots" id="dots"></div></div>
+  <div class="scene" id="scene"><span class="sky">☁️</span><div class="track" id="trk"></div><div class="bn" id="bn"></div></div>
+  <div class="card" id="qa"><div><span class="tag" id="tag"></span></div><div id="qb"></div><div class="opts" id="opts"></div><div id="fb"></div></div>
+</section>
+<section id="s2" class="card res" hidden>
+  <div class="big">🌳🔦</div><div id="finalRainbow" class="final-rainbow" aria-label="رنگین‌کمان خاموش">🌈</div><div><span id="finalGirl" class="final-girl" aria-label="دختر ماجراجو">👧🏻</span></div>
+  <h1 id="rn"></h1><div class="stars" id="rs"></div>
+  <p class="lvl" id="rl"></p><p id="rt" class="muted"></p>
+  <button class="go" id="again">ماجراجویی تازه</button>
+</section>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const fa=s=>String(s).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const pick=a=>a[R(0,a.length-1)];
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const lcm=(a,b)=>a*b/gcd(a,b);
+const fr=(n,d)=>`<span class="fr"><i>${fa(n)}</i><i>${fa(d)}</i></span>`;
+const mx=m=>`<span class="mx">${m.w||!m.n?`<b>${fa(m.w)}</b>`:''}${m.n?fr(m.n,m.d):''}</span>`;
+const imp=m=>m.w*m.d+m.n;
+const norm=(w,n,d)=>{w+=Math.floor(n/d);n%=d;if(!n)return{w,n:0,d:1};const g=gcd(n,d);return{w,n:n/g,d:d/g}};
+const toM=(num,den)=>norm(Math.floor(num/den),num%den,den);
+const op=(a,b,s)=>{const L=lcm(a.d,b.d);return toM(imp(a)*(L/a.d)+s*imp(b)*(L/b.d),L)};
+const key=m=>`${m.w}|${m.n}|${m.d}`;
+const val=m=>imp(m)/m.d;
+const P=[[2,4],[3,6],[2,6],[4,8],[5,10],[3,9],[2,8]];
+
+function ex(a,b,s,r){
+  const L=lcm(a.d,b.d),x=a.n*L/a.d,y=b.n*L/b.d;let t='';
+  if(a.d!==b.d)t+=`<p>مخرج مشترک ${fa(L)} است: ${fr(a.n,a.d)} می‌شود ${fr(x,L)} و ${fr(b.n,b.d)} می‌شود ${fr(y,L)}.</p>`;
+  if(s>0)t+=`<p>عددهای صحیح را با هم و کسرها را با هم جمع کن. اگر کسر از یک واحد بیشتر شد، یک واحد به عدد صحیح اضافه کن.</p>`;
+  else t+=x<y?`<p>چون ${fa(x)} از ${fa(y)} کوچک‌تر است، یک واحد از عدد صحیح قرض بگیر و ${fa(L)} قسمت به کسر اضافه کن، بعد کم کن.</p>`:`<p>عددهای صحیح را از هم و کسرها را از هم کم کن.</p>`;
+  return t+`<p>جواب درست: ${mx(r)}</p>`;
+}
+function mixOpts(r,a,b,s){
+  const dd=a.d===b.d?a.d:a.d+b.d;
+  const c=[[r.w+1,r.n,r.d],[r.w-1,r.n,r.d],[r.w,r.n+1,r.d],[r.w,r.n-1,r.d],[a.w+s*b.w,a.n+s*b.n,dd],[a.w+s*b.w,Math.abs(a.n-b.n),dd]];
+  const seen=new Set([key(r)]),out=[];
+  for(const [w,n,d] of c){if(w<0||n<0)continue;const m=norm(w,n,d);if(!seen.has(key(m))){seen.add(key(m));out.push(m)}}
+  let x=2;while(out.length<3){const m={...r,w:r.w+x++};if(!seen.has(key(m))){seen.add(key(m));out.push(m)}}
+  return shuf([r,...shuf(out).slice(0,3)]).map(m=>({k:key(m),h:mx(m)}));
+}
+function mk(a,b,s,tag,ins){
+  const r=op(a,b,s);
+  return{tag,h:`<p>${ins}</p><div class="ex">${mx(a)}<span>${s>0?'+':'−'}</span>${mx(b)}<span>=</span><span class="box">؟</span></div>`,o:mixOpts(r,a,b,s),a:key(r),e:ex(a,b,s,r)};
+}
+function gSame(kind){
+  const d=pick([4,5,6,7,8]);let n1,n2,w1=R(1,4),w2=R(1,3),s=1,tag,ins='حاصل را پیدا کن:';
+  if(kind==='add'){n1=R(1,d-2);n2=R(1,d-1-n1);tag='جمع با مخرج مساوی'}
+  else if(kind==='carry'){n1=R(2,d-1);n2=R(d-n1+1,d-1);tag='جمع با انتقال به عدد صحیح'}
+  else{s=-1;w1=R(3,6);w2=R(1,w1-1);if(kind==='sub'){n2=R(1,d-2);n1=R(n2+1,d-1);tag='تفریق با مخرج مساوی'}else{n1=R(1,d-2);n2=R(n1+1,d-1);tag='تفریق با قرض گرفتن'}}
+  return mk({w:w1,n:n1,d},{w:w2,n:n2,d},s,tag,ins);
+}
+function gDiff(kind){
+  let a,b;
+  for(let t=0;t<120;t++){
+    const [d1,d2]=pick(P);a={w:R(2,5),n:R(1,d1-1),d:d1};b={w:R(1,3),n:R(1,d2-1),d:d2};
+    if(Math.random()<.5)[a,b]=[b,a];
+    if(kind==='add')break;
+    if(val(a)<val(b))[a,b]=[b,a];
+    const fa_=a.n/a.d,fb=b.n/b.d;
+    if(val(a)===val(b)||fa_===fb)continue;
+    if(kind==='sub'&&fa_>fb&&a.w>b.w)break;
+    if(kind==='borrow'&&fa_<fb&&a.w>b.w)break;
+  }
+  return mk(a,b,kind==='add'?1:-1,kind==='add'?'جمع با مخرج‌های متفاوت':kind==='sub'?'تفریق با مخرج‌های متفاوت':'تفریق با مخرج‌های متفاوت و قرض','مخرج مشترک بگیر و حاصل را پیدا کن:');
+}
+function gConv(){
+  const d=R(3,8),m={w:R(1,4),n:R(1,d-1),d},c=imp(m);
+  const seen=new Set([c]),out=[];
+  for(const v of [m.w+m.n,m.w*d,c+1,c-1,c+d,m.w*m.n+d]){if(v>0&&!seen.has(v)){seen.add(v);out.push(v)}}
+  const opts=shuf([c,...shuf(out).slice(0,3)]).map(v=>({k:String(v),h:fr(v,d)}));
+  return{tag:'تبدیل عدد مخلوط به کسر',h:`<p>این عدد مخلوط را به کسر تبدیل کن:</p><div class="ex">${mx(m)}<span>=</span><span class="box">؟</span></div>`,o:opts,a:String(c),e:`<p>عدد صحیح را در مخرج ضرب کن و با صورت جمع کن: ${fa(m.w)} × ${fa(d)} + ${fa(m.n)} = ${fa(c)}</p><p>جواب درست: ${fr(c,d)}</p>`};
+}
+function gCommon(){
+  const [d1,d2]=pick(P),n1=R(1,d1-1),k=d2/d1,ans=n1*k;
+  const seen=new Set([ans]),out=[];
+  for(const v of [n1,d2,ans+1,ans-1,ans+k,n1+k]){if(v>0&&!seen.has(v)){seen.add(v);out.push(v)}}
+  const opts=shuf([ans,...shuf(out).slice(0,3)]).map(v=>({k:String(v),h:fa(v)}));
+  return{tag:'مخرج مشترک گرفتن',h:`<p>صورت را طوری کامل کن که دو کسر مساوی شوند:</p><div class="ex">${fr(n1,d1)}<span>=</span>${fr('؟',d2)}</div>`,o:opts,a:String(ans),e:`<p>مخرج در ${fa(k)} ضرب شده (${fa(d1)} × ${fa(k)} = ${fa(d2)})، پس صورت را هم در ${fa(k)} ضرب کن: ${fa(n1)} × ${fa(k)} = ${fa(ans)}</p>`};
+}
+
+function fractionOptions(r,candidates){
+  const seen=new Set([key(r)]),out=[];
+  for(const [n,d] of candidates){
+    if(!Number.isInteger(n)||!Number.isInteger(d)||n<=0||d<=0)continue;
+    const m=toM(n,d),k=key(m);
+    if(!seen.has(k)){seen.add(k);out.push(m)}
+  }
+  let extra=2;
+  while(out.length<3){
+    const m=toM(imp(r)+extra,r.d),k=key(m);
+    if(!seen.has(k)){seen.add(k);out.push(m)}
+    extra++;
+  }
+  return shuf([r,...shuf(out).slice(0,3)]).map(m=>({k:key(m),h:mx(m)}));
+}
+function pickProperFraction(){
+  const choices=[[1,2],[1,3],[2,3],[1,4],[3,4],[2,5],[3,5],[4,5],[1,6],[5,6],[3,8],[5,8]];
+  const [n,d]=pick(choices);
+  return {n,d};
+}
+function gMul(example=false){
+  let a=example?{n:2,d:3}:pickProperFraction(),b=example?{n:1,d:3}:pickProperFraction();
+  const rawN=a.n*b.n,rawD=a.d*b.d,r=toM(rawN,rawD);
+  const candidates=[[a.n*b.n,a.d],[a.n,a.d*b.d],[a.n*b.d,a.d*b.n],[rawN+1,rawD],[rawN,rawD+1]];
+  return{
+    tag:'ضرب کسرها',
+    h:`<p>در باغ جنگلی، ${fr(a.n,a.d)} از زمین گل‌کاری شده است و ${fr(b.n,b.d)} از قسمت گل‌کاری‌شده، گل رز است. چه کسری از کل زمین گل رز است؟</p><p>برای حل مسئله، ضرب زیر را انجام بده:</p><div class="ex">${fr(a.n,a.d)}<span>×</span>${fr(b.n,b.d)}<span>=</span><span class="box">؟</span></div>`,
+    o:fractionOptions(r,candidates),a:key(r),
+    e:`<p>وقتی می‌گوییم ${fr(b.n,b.d)} از ${fr(a.n,a.d)}، یعنی باید دو کسر را در هم ضرب کنیم.</p><p>برای ضرب کسرها، صورت‌ها را در هم و مخرج‌ها را در هم ضرب می‌کنیم:</p><div class="ex">${fr(a.n,a.d)} × ${fr(b.n,b.d)} = ${fr(rawN,rawD)}</div><p>با ساده کردن کسر، جواب می‌شود: ${mx(r)}</p>`
+  };
+}
+function gDiv(){
+  let a=pickProperFraction(),b=pickProperFraction();
+  const rawN=a.n*b.d,rawD=a.d*b.n,r=toM(rawN,rawD);
+  const candidates=[[a.n*b.n,a.d*b.d],[a.n*b.d,a.d],[a.d*b.n,a.n*b.d],[rawN+1,rawD],[rawN,rawD+1]];
+  return{
+    tag:'تقسیم کسرها',
+    h:`<p>${fr(a.n,a.d)} لیتر آب را به‌طور مساوی در ظرف‌هایی با گنجایش ${fr(b.n,b.d)} لیتر می‌ریزیم. چند ظرف پر می‌شود؟</p><p>برای حل مسئله، تقسیم زیر را انجام بده:</p><div class="ex">${fr(a.n,a.d)}<span>÷</span>${fr(b.n,b.d)}<span>=</span><span class="box">؟</span></div>`,
+    o:fractionOptions(r,candidates),a:key(r),
+    e:`<p>برای تقسیم کسرها، کسر اول را در معکوس کسر دوم ضرب می‌کنیم:</p><div class="ex">${fr(a.n,a.d)} ÷ ${fr(b.n,b.d)} = ${fr(a.n,a.d)} × ${fr(b.d,b.n)}</div><p>حاصل برابر ${fr(rawN,rawD)} است؛ پس از ساده کردن: ${mx(r)}</p>`
+  };
+}
+
+
+function gFracOp(sign){
+  let a=pickProperFraction(),b=pickProperFraction();
+  let n=sign>0?a.n*b.d+b.n*a.d:a.n*b.d-b.n*a.d;
+  for(let tries=0;sign<0 && n<=0 && tries<20;tries++){a=pickProperFraction();b=pickProperFraction();n=a.n*b.d-b.n*a.d;}
+  if(n<=0){[a,b]=[b,a];n=a.n*b.d-b.n*a.d;}
+  const d=a.d*b.d,r=toM(n,d),sym=sign>0?'+':'−';
+  return{tag:sign>0?'جمع کسرها با مخرج‌های متفاوت':'تفریق کسرها با مخرج‌های متفاوت',
+    h:`<p>مخرج مشترک بگیر و حاصل را پیدا کن:</p><div class="ex">${fr(a.n,a.d)}<span>${sym}</span>${fr(b.n,b.d)}<span>=</span><span class="box">؟</span></div>`,
+    o:fractionOptions(r,[[n+1,d],[Math.max(1,n-1),d],[a.n+b.n,a.d+b.d],[n,d+1]]),a:key(r),
+    e:`<p>مخرج مشترک ${fa(d)} است. صورت‌ها را پس از هم‌مخرج کردن ${sign>0?'جمع':'از هم کم'} می‌کنیم.</p><p>جواب ساده‌شده: ${mx(r)}</p>`};
+}
+function gMulMixed(){
+  const w=R(1,2),a=pickProperFraction(),b=pickProperFraction();
+  const m={w,n:a.n,d:a.d},rawN=imp(m)*b.n,rawD=m.d*b.d,r=toM(rawN,rawD);
+  return{tag:'ضرب عدد مخلوط در کسر',h:`<p>یک روبان به طول ${mx(m)} متر داری. اگر ${fr(b.n,b.d)} آن را برای تزیین استفاده کنی، چند متر روبان مصرف می‌شود؟</p><p>برای حل مسئله، ضرب زیر را انجام بده:</p><div class="ex">${mx(m)} <span>×</span> ${fr(b.n,b.d)} <span>=</span><span class="box">؟</span></div>`,o:fractionOptions(r,[[rawN+1,rawD],[rawN,rawD+1],[imp(m)*b.d,m.d*b.n],[m.w*b.n,m.d*b.d]]),a:key(r),e:`<p>ابتدا عدد مخلوط را به کسر تبدیل می‌کنیم: ${fr(imp(m),m.d)}. سپس صورت‌ها و مخرج‌ها را در هم ضرب می‌کنیم.</p><p>جواب: ${mx(r)}</p>`};
+}
+function gMulMixedBoth(){
+  const a={w:R(1,2),...pickProperFraction()},b={w:R(1,2),...pickProperFraction()};
+  const rawN=imp(a)*imp(b),rawD=a.d*b.d,r=toM(rawN,rawD);
+  return{tag:'ضرب دو عدد مخلوط',h:`<p>طول یک باغچه ${mx(a)} متر و عرض آن ${mx(b)} متر است. مساحت باغچه چند مترمربع است؟</p><p>برای حل مسئله، دو عدد مخلوط را در هم ضرب کن:</p><div class="ex">${mx(a)} <span>×</span> ${mx(b)} <span>=</span><span class="box">؟</span></div>`,o:fractionOptions(r,[[rawN+1,rawD],[rawN,rawD+1],[imp(a)+imp(b),rawD],[imp(a)*b.d, a.d*imp(b)]]),a:key(r),e:`<p>ابتدا هر دو عدد مخلوط را به کسر تبدیل می‌کنیم، سپس صورت‌ها و مخرج‌ها را در هم ضرب کرده و در پایان ساده می‌کنیم.</p><p>جواب: ${mx(r)}</p>`};
+}
+function gDivMixed(){
+  const a={w:R(1,2),...pickProperFraction()},b=pickProperFraction();
+  const rawN=imp(a)*b.d,rawD=a.d*b.n,r=toM(rawN,rawD);
+  return{tag:'تقسیم عدد مخلوط بر کسر',h:`<p>${mx(a)} متر پارچه داریم. اگر برای هر عروسک ${fr(b.n,b.d)} متر پارچه لازم باشد، چند عروسک می‌توان دوخت؟</p><p>برای حل مسئله، تقسیم زیر را انجام بده:</p><div class="ex">${mx(a)} <span>÷</span> ${fr(b.n,b.d)} <span>=</span><span class="box">؟</span></div>`,o:fractionOptions(r,[[rawN+1,rawD],[rawN,rawD+1],[imp(a)*b.n,a.d*b.d],[b.n*a.d,b.d*imp(a)]]),a:key(r),e:`<p>عدد مخلوط را به کسر تبدیل می‌کنیم و در معکوس کسر دوم ضرب می‌کنیم.</p><p>جواب ساده‌شده: ${mx(r)}</p>`};
+}
+
+function bars(m){
+  const u=m.w+(m.n?1:0);let h='<div class="row"><div style="display:flex;gap:6px;flex-wrap:wrap">';
+  for(let i=0;i<u;i++){const f=i<m.w?m.d:m.n;h+='<div class="unit">'+Array.from({length:m.d},(_,c)=>`<i class="${c<f?'f':''}"></i>`).join('')+'</div>'}
+  return h+'</div></div>';
+}
+function gVis(){
+  const [d1,d2]=pick([[2,4],[3,6],[4,8],[2,6]]);
+  let a={w:R(1,2),n:R(1,d1-1),d:d1},b={w:R(1,2),n:R(1,d2-1),d:d2};
+  if(Math.random()<.5)[a,b]=[b,a];
+  const q=mk(a,b,1,'شکل را ببین و جمع کن','');
+  q.h=`<p>هر مستطیل یک کیک کامل است. دو شکل را بخوان، عددها را بنویس و جمع کن:</p><div class="vis">${bars(a)}<span class="op">+</span>${bars(b)}</div>`;
+  q.e=`<p>شکل اول ${mx(a)} و شکل دوم ${mx(b)} است.</p>`+q.e;
+  return q;
+}
+function gShade(){
+  // کسر داده می‌شود؛ دانش‌آموز قسمت‌ها را رنگ می‌کند و گزینه‌ی کسر درست را انتخاب می‌کند.
+  const {n,d}=pickProperFraction();
+  const r={w:0,n,d};
+  const opts=fractionOptions(r,[[n+1,d],[Math.max(1,n-1),d],[n,d+1],[n*2,d*2],[n+1,d+1]]);
+  return{tag:'رنگ‌آمیزی کسر و انتخاب پاسخ',shade:r,o:opts,a:key(r),
+    h:`<p>شکل به ${fa(d)} قسمت مساوی تقسیم شده است. ${fa(n)} قسمت را با رنگ صورتی رنگ کن؛ سپس گزینه‌ای را انتخاب کن که مقدار قسمت‌های رنگ‌شده را نشان می‌دهد.</p>
+    <div class="row" style="align-items:center;gap:12px"><b>شکل را رنگ کن</b><div class="unit big paint-shape" data-shape="single">${Array.from({length:d},(_,j)=>`<button class="c" data-shape="single" aria-label="قسمت ${j+1}"></button>`).join('')}</div></div>
+    <p class="muted" id="cnt">به تعداد صورت کسر، قسمت‌ها را رنگ کن.</p><button class="go" id="chk">بررسی رنگ‌آمیزی</button>`,
+    e:`<p>مخرج ${fa(d)} یعنی شکل به ${fa(d)} قسمت مساوی تقسیم شده و صورت ${fa(n)} یعنی ${fa(n)} قسمت باید رنگ شود.</p><p>پس کسر درست ${fr(n,d)} است.</p>`};
+}
+
+
+const X=k=>70+k*120,W=X(20)+180;
+const platformBottom=k=>k<=10?44:62+(k-11)*18;
+let Q=[],i=0,gems=0,st=[],name='',locked=false,snd=true,AC;
+const D=matchMedia('(prefers-reduced-motion: reduce)').matches?1:750;
+const world=k=>k<=10?1:2;
+const GOOD=['آفرین! پریدی! 🎉','عالی بود، سنگ بعدی مال توست ✨','دقیقاً درسته 🌸','چه پرشی! 💎'];
+const BN={0:'برکه‌ی نیلوفری 🌸 از روی سنگ‌های رنگی بپر!',4:'ماهی‌های رنگین‌کمانی 🐠 راه را نشانت می‌دهند!',9:'آفرین! به پای ابرها رسیدی ☁️',10:'حالا نوبت صعود از ابرهاست! ☁️',14:'از میان ابرهای صورتی و بنفش بالا برو! 🌈',18:'ستاره‌ی رنگین‌کمان نزدیک است! ⭐'};
+function beep(notes){
+  if(!snd)return;
+  try{
+    const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+    AC=AC||new C();if(AC.state==='suspended')AC.resume();
+    const losing=notes.length===2&&notes[0]<400;
+    notes.forEach((f,j)=>{
+      const o=AC.createOscillator(),g=AC.createGain(),t=AC.currentTime+j*(losing?.17:.13);
+      o.type=losing?'sine':'sine';o.frequency.setValueAtTime(f,t);
+      g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(losing?.055:.085,t+.025);g.gain.exponentialRampToValueAtTime(.0001,t+(losing?.22:.19));
+      o.connect(g);g.connect(AC.destination);o.start(t);o.stop(t+(losing?.24:.21));
+    });
+  }catch(e){}
+}
+function show(s){['s0','s1','s2'].forEach(x=>$('#'+x).hidden=x!==s)}
+function build(){
+  let h=`<div class="water" style="width:${X(10)+75}px"></div>`;
+  for(let k=0;k<=20;k++){
+    const y=platformBottom(k);
+    if(k<=10){
+      if(k===0) h+=`<div class="bank" style="left:${X(k)-90}px;width:190px"></div>`;
+      h+=`<div class="pl w1" style="left:${X(k)-40}px;bottom:${y}px"></div>`;
+      if(k<10){
+        h+=`<span class="dec" style="left:${X(k)+30}px;bottom:${105+R(0,85)}px">${pick(['🪷','🌸','🐟','🐠','🦋','🫧','🌺','🐢'])}</span>`;
+        h+=`<span class="grass" style="left:${X(k)-65}px">${pick(['🌾','🌿','🌱','🌼'])}</span>`;
+      }
+    }else{
+      h+=`<div class="pl cloud" style="left:${X(k)-50}px;bottom:${y}px"></div>`;
+      if(k<20)h+=`<span class="dec" style="left:${X(k)+28}px;bottom:${y+45+R(0,35)}px">${pick(['⭐','🦄','🪽','✨','🌟','🦋','💫'])}</span>`;
+    }
+  }
+  h+=`<span class="dec" style="left:${X(20)+15}px;bottom:${platformBottom(20)+48}px;font-size:90px"><span class="rainbow-dormant">🌈</span></span>
+  <div class="girl" id="girl" role="img" aria-label="دختر ماجراجو" style="left:${X(0)-39}px;bottom:${platformBottom(0)+12}px">👧🏻</div>`;
+  $('#trk').innerHTML=h;$('#trk').style.width=W+'px';cam(0,true);
+}
+function cam(k,now){
+  const t=$('#trk');if(now)t.style.transition='none';
+  t.style.transform=`translateX(${-Math.max(0,X(k)-110)}px)`;
+  if(now){t.offsetWidth;t.style.transition=''}
+  $('#scene').className='scene '+(k<=10?'w1':'clouds');
+}
+function banner(k){const t=BN[k];if(!t)return;const b=$('#bn');b.textContent=t;b.classList.add('show');setTimeout(()=>b.classList.remove('show'),2300)}
+function fly(txt,x,y){const s=document.createElement('span');s.className='fly';s.textContent=txt;s.style.cssText=`left:${x}px;top:${y}px`;$('#scene').appendChild(s);s.animate([{transform:'translateY(0)',opacity:1},{transform:`translate(${R(-30,30)}px,-70px)`,opacity:0}],{duration:D+150}).finished.then(()=>s.remove())}
+function jump(k,ok){
+  const g=$('#girl'),dx=X(k+1)-X(k),rise=platformBottom(k+1)-platformBottom(k);
+  // پرش در مسیر ابرها رو به بالا و فرود دقیق روی ابر بعدی انجام می‌شود.
+  const arc=k>=10?112:90;
+  const kf=ok?[{transform:'translate(0,0)'},{transform:`translate(${dx/2}px,${-(arc+rise/2)}px) rotate(8deg)`,offset:.5},{transform:`translate(${dx}px,${-rise}px)`}]
+   :[{transform:'translate(0,0)'},{transform:`translate(${dx*.4}px,-70px)`,offset:.4},{transform:`translate(${dx*.75}px,10px)`,offset:.6},{transform:`translate(${dx*.8}px,140px)`,opacity:0}];
+  const a=g.animate(kf,{duration:D,easing:'ease-in-out',fill:'forwards'});
+  return a.finished.then(()=>{g.style.left=X(k+1)-39+'px';g.style.bottom=(platformBottom(k+1)+12)+'px';a.cancel();if(!ok)g.animate([{opacity:0,transform:'translateY(-70px)'},{opacity:1,transform:'none'}],{duration:D*.7})});
+}
+function splash(k){setTimeout(()=>{const s=document.createElement('span');s.className='dec';s.textContent='💦';s.style.cssText=`left:${X(k)+(X(k+1)-X(k))*.8-10}px;bottom:36px;font-size:40px`;$('#trk').appendChild(s);s.animate([{opacity:1},{opacity:0}],{duration:1200}).finished.then(()=>s.remove())},D*.6)}
+function hud(){$('#gm').textContent='💎 '+fa(gems);$('#dots').innerHTML=Q.map((_,k)=>`<i class="${st[k]===true?'ok':st[k]===false?'no':k===i?'cur':''}"></i>`).join('')}
+function start(){
+  name=$('#nm').value.trim()||'ماجراجو';
+  Q=[gConv(),gCommon(),gSame('add'),gDiff('add'),gFracOp(1),gSame('sub'),gDiff('sub'),gDiff('borrow'),gSame('carry'),gFracOp(-1),gMul(true),gMulMixed(),gMulMixedBoth(),gMul(),gDiv(),gDivMixed(),gDiv(),gVis(),gShade(),gCommon()];
+  i=0;gems=0;st=[];show('s1');$('#who').textContent='👧🏻 '+name;build();draw();
+}
+function draw(){
+  const q=Q[i];locked=false;$('#fb').innerHTML='';hud();banner(i);
+  $('#tag').textContent=`مرحله ${fa(i+1)}: ${q.tag}`;
+  let h=q.h;
+  if(q.shade){
+    $('#opts').innerHTML='';$('#qb').innerHTML=h;return;
+  }
+  if(q.shadePair){
+    $('#opts').innerHTML='';$('#qb').innerHTML=h;return;
+  }
+  if(q.shade){
+    const {w,d}=q.shade;h+='<div class="units">';
+    for(let u=0;u<=w;u++)h+='<div class="unit big">'+Array.from({length:d},()=>'<button class="c" aria-label="قسمت"></button>').join('')+'</div>';
+    h+='</div><p class="muted" id="cnt"></p><button class="go" id="chk">بپر! بررسی</button>';
+    $('#opts').innerHTML='';$('#qb').innerHTML=h;cnt();
+  }else{$('#qb').innerHTML=h;$('#opts').innerHTML=q.o.map(o=>`<button class="opt" data-k="${o.k}">${o.h}</button>`).join('')}
+}
+function cnt(){$('#cnt').textContent=`قسمت‌های رنگ‌شده: ${fa(document.querySelectorAll('.c.on').length)}`}
+async function answered(ok,e){
+  locked=true;st[i]=ok;if(ok)gems++;hud();beep(ok?[660,880,1100]:[300,220]);
+  cam(i+1);if(!ok)splash(i);
+  await jump(i,ok);
+  if(ok)for(let n=0;n<6;n++)fly(pick(['✨','💎','⭐']),85+R(0,40),100+R(0,30));
+  $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><p><b>${ok?pick(GOOD):'این بار پرش کامل نشد؛ دوست کوچولوی جنگل کمکت کرد دوباره تلاش کنی. پاسخ درست:'}</b></p>${ok?'':Q[i].e}<button class="go" id="nx">${i===19?'روشن کردن رنگین‌کمان 🌈':'ادامه ماجراجویی'}</button></div>`;
+  $('#nx').focus();
+}
+function confetti(){const r=$('#s2');for(let n=0;n<36;n++){const s=document.createElement('span');s.className='cf';s.textContent=pick(['🎉','✨','💎','🌸','⭐','🎀']);s.style.left=R(0,95)+'%';r.appendChild(s);s.animate([{transform:'translateY(0) rotate(0)',opacity:1},{transform:`translateY(520px) rotate(${R(-360,360)}deg)`,opacity:.2}],{duration:R(2200,4200),delay:R(0,900),fill:'forwards'}).finished.then(()=>s.remove())}}
+function result(){
+  show('s2');const fg=$('#finalGirl'),rb=$('#finalRainbow');fg.classList.remove('jump-on');void fg.offsetWidth;fg.classList.add('jump-on');
+  fg.addEventListener('animationend',()=>{rb.classList.add('lit');rb.setAttribute('aria-label','رنگین‌کمان روشن شد');document.querySelectorAll('.rainbow-dormant').forEach(x=>x.classList.add('lit'));beep([523,659,784,1047]);},{once:true});confetti();
+  $('#rn').textContent=name;$('#rs').textContent='⭐'.repeat(Math.max(1,Math.round(gems/2)));
+  $('#rl').textContent=`${fa(gems)} الماس از ${fa(20)}`;
+  const l=gems>=18?'خیلی‌خوب':gems>=15?'خوب':gems>=11?'قابل قبول':'نیاز به تلاش بیشتر';
+  $('#rt').textContent=`سطح: ${l}. `+(gems>=15?'تو موفق شدی فانوس جادویی جنگل را روشن کنی و همه‌ی مسیرها را نجات بدهی! 🌟':'تا روشن شدن فانوس جنگل فقط چند قدم مانده است. یک بار دیگر تلاش کن!');
+}
+$('#st').onclick=start;$('#nm').onkeydown=e=>{if(e.key==='Enter')start()};
+$('#again').onclick=()=>show('s0');
+$('#sn').onclick=()=>{snd=!snd;$('#sn').textContent=snd?'🔊':'🔇';if(snd)beep([660,880,1100])};
+$('#sn').textContent='🔊';
+document.addEventListener('click',e=>{
+  const t=e.target;
+  if(t.closest('.opt')&&!locked){
+    const k=t.closest('.opt').dataset.k,q=Q[i];
+    document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;if(b.dataset.k===q.a)b.classList.add('good');else if(b.dataset.k===k)b.classList.add('bad')});
+    answered(k===q.a);
+  }else if(t.classList.contains('c')&&!locked){t.classList.toggle('on');cnt()}
+  else if(t.id==='chk'&&!locked){const q=Q[i];if(q.shade){const painted=document.querySelectorAll('.c.on').length;if(painted!==q.shade.n){$('#cnt').textContent=`باید دقیقاً ${fa(q.shade.n)} قسمت را رنگ کنی؛ دوباره تلاش کن.`;return;}t.remove();$('#cnt').textContent='آفرین! حالا گزینه‌ای را انتخاب کن که این کسر را نشان می‌دهد.';$('#opts').innerHTML=q.o.map(o=>`<button class="opt" data-k="${o.k}">${o.h}</button>`).join('');}else if(q.shadePair){const ca=document.querySelectorAll('.c[data-shape="a"].on').length,cb=document.querySelectorAll('.c[data-shape="b"].on').length;if(ca!==q.shadePair.a.n||cb!==q.shadePair.b.n){$('#cnt').textContent='تعداد قسمت‌های رنگ‌شده درست نیست؛ دوباره تلاش کن.';return;}t.remove();$('#cnt').textContent='آفرین! حالا حاصل جمع دو کسر را انتخاب کن.';$('#opts').innerHTML=q.o.map(o=>`<button class="opt" data-k="${o.k}">${o.h}</button>`).join('');}else{t.disabled=true;answered(document.querySelectorAll('.c.on').length===imp(q.shade));}}
+  else if(t.id==='nx'){if(i===19)result();else{i++;draw()}}
+});
+</script>
+</body>
+</html>
